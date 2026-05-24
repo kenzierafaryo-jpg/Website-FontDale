@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FontDale Store Directory — Browse our 200+ tenants across the North Gallery and South Pavilion wings.">
+  <title>Store Directory — FontDale</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header scrolled" id="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="../index.html" class="logo">
+          <span class="logo-name">Font<span>Dale</span></span>
+          <span class="logo-tagline">Premium Lifestyle Mall</span>
+        </a>
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="directory.html" class="nav-link active">Directory</a>
+          <a href="events.html" class="nav-link">Events</a>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="newsletter.html" class="nav-link">Newsletter</a>
+        </nav>
+        <div class="header-actions">
+          <a href="newsletter.html" class="header-cta">Subscribe</a>
+          <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+    <a href="../index.html" class="nav-link">Home</a>
+    <a href="directory.html" class="nav-link">Directory</a>
+    <a href="events.html" class="nav-link">Events</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="newsletter.html" class="nav-link">Newsletter</a>
+  </nav>
+
+  <main>
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero" style="padding-top:var(--nav-height);">
+      <div class="page-hero-bg" style="background-image:url('https://i.pinimg.com/1200x/ae/5a/53/ae5a53ad64e3e63a53657aaed8f109a1.jpg');"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content">
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a>
+          <span class="breadcrumb-sep">›</span>
+          <span>Directory</span>
+        </div>
+        <h1 class="page-hero-title">Store <em>Directory</em></h1>
+      </div>
+    </section>
+
+    <!-- ========== FILTERS ========== -->
+    <div class="directory-filters">
+      <div class="container">
+        <div class="filter-row">
+          <span class="filter-label">Filter by:</span>
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="fashion">Fashion</button>
+          <button class="filter-btn" data-filter="dining">Dining</button>
+          <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+          <button class="filter-btn" data-filter="beauty">Beauty</button>
+          <button class="filter-btn" data-filter="entertainment">Entertainment</button>
+
+          <div class="filter-search">
+            <span class="filter-search-icon">🔍</span>
+            <input type="text" placeholder="Search stores..." class="filter-search-input" aria-label="Search stores">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== DIRECTORY CONTENT ========== -->
+    <section class="section">
+      <div class="container">
+
+        <!-- NORTH GALLERY -->
+        <div class="wing-section-header">
+          <span class="wing-badge">Wing 1</span>
+          <h2 class="wing-section-title">North Gallery</h2>
+        </div>
+
+        <div class="tenant-grid" id="tenant-grid">
+
+          <!-- Tenant 1 -->
+          <article class="tenant-card reveal" data-category="fashion">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://i.pinimg.com/1200x/65/a4/60/65a4604d0e42e92ae6c1cb345ee69cf4.jpg" alt="Maison Élite" class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Fashion</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">North Gallery · Level 1</span>
+              <h3 class="tenant-card-name">Dior</h3>
+              <p class="tenant-card-desc">A Parisian-born luxury fashion house bringing couture craftsmanship and timeless silhouettes to FontDale's most prestigious retail floor.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 10:00 – 22:00</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> NGL-101</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tenant 2 -->
+          <article class="tenant-card reveal reveal-delay-1" data-category="dining">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://www.aperitif.com/wp-content/uploads/2024/12/Best-Fine-Dining-Restaurants-in-the-World-9-1536x864.png" alt="Le Jardin" class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Dining</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">North Gallery · Level 3</span>
+              <h3 class="tenant-card-name">Narisawa</h3>
+              <p class="tenant-card-desc">An authentic Japanese fine dining experience led by Chef Haruto Nakamura, offering seasonally inspired omakase menus with premium sake pairings.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 11:30 – 22:00</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> NGL-302</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tenant 3 -->
+          <article class="tenant-card reveal reveal-delay-2" data-category="beauty">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://i.pinimg.com/736x/77/a9/ee/77a9ee227ff3026d8d8d6ff967b249c5.jpg" alt="Lumière Studio" class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Beauty</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">North Gallery · Level 2</span>
+              <h3 class="tenant-card-name">Sephora</h3>
+              <p class="tenant-card-desc">Premium skincare and cosmetics boutique featuring exclusive European brands alongside bespoke facial and wellness treatments.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 10:00 – 21:30</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> NGL-205</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tenant 4 -->
+          <article class="tenant-card reveal" data-category="lifestyle">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://asset.kompas.com/crops/hFMnSwkKluuTLPFC3ia-FBIDcRI=/0x0:0x0/1200x800/data/photo/2021/04/28/6089384a0ad09.jpg" alt="Atlas Living" class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Lifestyle</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">North Gallery · Level 2</span>
+              <h3 class="tenant-card-name">Ace Hardware</h3>
+              <p class="tenant-card-desc">A home décor and lifestyle store offering furniture, art pieces, and curated objects that elevate modern living spaces.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 10:00 – 22:00</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> NGL-208</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tenant 5 -->
+          <article class="tenant-card reveal reveal-delay-1" data-category="fashion">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://i.pinimg.com/1200x/f4/da/0f/f4da0ff6bb83c03716920a9fb5c08238.jpg" alt="Verano & Co." class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Fashion</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">North Gallery · Level 1</span>
+              <h3 class="tenant-card-name">Nike</h3>
+              <p class="tenant-card-desc">Contemporary fashion label blending resort wear aesthetics with urban sensibility. Known for effortless, sun-kissed collections.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 10:00 – 22:00</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> NGL-115</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tenant 6 -->
+          <article class="tenant-card reveal reveal-delay-2" data-category="entertainment">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://i.pinimg.com/1200x/bc/40/d8/bc40d801e68067ecec114db9e957abcd.jpg" alt="Velocity Cinema" class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Entertainment</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">North Gallery · Level 4</span>
+              <h3 class="tenant-card-name">XXI</h3>
+              <p class="tenant-card-desc">FontDale's flagship premium movie experience with IMAX, Dolby Atmos, and exclusive director-cut screenings in a luxury setting.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 09:00 – 24:00</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> NGL-401</span>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- end tenant-grid north -->
+
+        <!-- SOUTH PAVILION -->
+        <div class="wing-section-header" style="margin-top:var(--spacing-xl);">
+          <span class="wing-badge">Wing 2</span>
+          <h2 class="wing-section-title">South Pavilion</h2>
+        </div>
+
+        <div class="tenant-grid" id="tenant-grid-south">
+
+          <!-- Tenant 7 -->
+          <article class="tenant-card reveal" data-category="dining">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://images.malkelapagading.com/articles/Nikmati-Beragam-Hidangan-Nusantara-di.jpg" alt="Nusantara Kitchen" class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Dining</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">South Pavilion · Level 1</span>
+              <h3 class="tenant-card-name">Remboelan</h3>
+              <p class="tenant-card-desc">A celebration of Indonesia's rich culinary diversity, reimagining traditional recipes through a contemporary fine-dining lens.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 10:30 – 22:00</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> SPV-105</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tenant 8 -->
+          <article class="tenant-card reveal reveal-delay-1" data-category="fashion">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://www.batikkeris.co.id/image/news/80871201_486695485292687_5605588329979192491_n.jpg" alt="Batik Raya Studio" class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Fashion</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">South Pavilion · Level 1</span>
+              <h3 class="tenant-card-name">Batik Keris</h3>
+              <p class="tenant-card-desc">Heritage batik brand reinterpreted for the modern wardrobe. Each piece is a hand-crafted conversation between tradition and contemporary style.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 10:00 – 21:00</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> SPV-112</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tenant 9 -->
+          <article class="tenant-card reveal reveal-delay-2" data-category="lifestyle">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://shopgoldentriangle.com/wp-content/uploads/2024/05/barnes-noble.jpg" alt="The Book Lounge" class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Lifestyle</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">South Pavilion · Level 2</span>
+              <h3 class="tenant-card-name">Barnes &amp; Noble</h3>
+              <p class="tenant-card-desc">A magnificent multi-level bookstore offering an extensive collection of literature, art books, and rare publications from around the world. An inspiring destination where global stories, knowledge, and culture come together in an elegant and immersive space.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 09:00 – 22:00</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> SPV-207</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tenant 10 -->
+          <article class="tenant-card reveal" data-category="beauty">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/e7/f6/de/frontliner-desk.jpg?w=900&h=500&s=1" alt="Purity Spa" class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Beauty</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">South Pavilion · Level 3</span>
+              <h3 class="tenant-card-name">Nest</h3>
+              <p class="tenant-card-desc">Holistic wellness retreat offering traditional Javanese body treatments for family reflexology alongside modern spa therapies for complete rejuvenation.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 10:00 – 21:00</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> SPV-305</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tenant 11 -->
+          <article class="tenant-card reveal reveal-delay-1" data-category="entertainment">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://www.eap-magazin.de/medium/Gamestate_MallOfTheNetherlands.jpg?m=26017&w=1920&h=1440&g=0" alt="GameVerse" class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Entertainment</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">South Pavilion · Level 4</span>
+              <h3 class="tenant-card-name">GameState</h3>
+              <p class="tenant-card-desc">A grand world-class arcade destination featuring massive interactive play zones, immersive attractions, neon-lit entertainment halls, and exciting experiences designed for visitors of all ages.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 10:00 – 23:00</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> SPV-402</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tenant 12 -->
+          <article class="tenant-card reveal reveal-delay-2" data-category="dining">
+            <div class="tenant-card-img-wrapper">
+              <img src="https://images.bisnis.com/posts/2022/09/20/1579437/excelso-photo.jpg" alt="Brew & Ground" class="tenant-card-img" loading="lazy">
+              <span class="tenant-card-category-badge">Dining</span>
+            </div>
+            <div class="tenant-card-body">
+              <span class="tenant-card-wing">South Pavilion · Level 1</span>
+              <h3 class="tenant-card-name">Excelso</h3>
+              <p class="tenant-card-desc">A beautifully crafted café experience showcasing premium Indonesian coffee beans, artisanal brews, and warm contemporary interiors. A welcoming destination where rich local flavors and exceptional coffee culture come together.</p>
+              <div class="tenant-card-meta">
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">🕐</span> 08:00 – 22:00</span>
+                <span class="tenant-meta-item"><span class="tenant-meta-icon">📍</span> SPV-118</span>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- end tenant-grid south -->
+
+        <div class="no-results" role="alert">
+          <p style="font-family:var(--font-display);font-size:1.5rem;color:var(--color-cream);margin-bottom:0.5rem;">No stores found</p>
+          <p>Try a different search term or filter.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" aria-label="Site Footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <span class="logo-name">Font<span>Dale</span></span>
+          </a>
+          <p class="footer-desc">FontDale is Jakarta's premier lifestyle mall located at Arcadia Circle. Opened in 2025, home to over 200 brands across two iconic wings.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Instagram">ig</a>
+            <a href="#" class="social-link" aria-label="Twitter">x</a>
+            <a href="#" class="social-link" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="directory.html">Store Directory</a></li>
+            <li><a href="events.html">Events Calendar</a></li>
+            <li><a href="about.html">About FontDale</a></li>
+            <li><a href="newsletter.html">Newsletter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Wings</h4>
+          <ul class="footer-links">
+            <li><a href="directory.html">North Gallery</a></li>
+            <li><a href="directory.html">South Pavilion</a></li>
+            <li><a href="directory.html">Lumen Skywalk</a></li>
+            <li><a href="directory.html">Food Hall</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">📍</span>
+            <span class="footer-contact-text">Arcadia Circle, West District<br>City Center, 12345</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">🕐</span>
+            <span class="footer-contact-text">Daily: 10:00 – 22:00</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">✉</span>
+            <span class="footer-contact-text">hello@fontdale.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 FontDale. All rights reserved.</p>
+        <nav class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scroll-top" aria-label="Scroll to top">↑</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

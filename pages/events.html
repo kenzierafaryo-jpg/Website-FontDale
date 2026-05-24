@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FontDale Events — Discover current and upcoming events at FontDale mall, from fashion shows to culinary experiences.">
+  <title>Events — FontDale</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header scrolled" id="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="../index.html" class="logo">
+          <span class="logo-name">Font<span>Dale</span></span>
+          <span class="logo-tagline">Premium Lifestyle Mall</span>
+        </a>
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="directory.html" class="nav-link">Directory</a>
+          <a href="events.html" class="nav-link active">Events</a>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="newsletter.html" class="nav-link">Newsletter</a>
+        </nav>
+        <div class="header-actions">
+          <a href="newsletter.html" class="header-cta">Subscribe</a>
+          <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+    <a href="../index.html" class="nav-link">Home</a>
+    <a href="directory.html" class="nav-link">Directory</a>
+    <a href="events.html" class="nav-link">Events</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="newsletter.html" class="nav-link">Newsletter</a>
+  </nav>
+
+  <main>
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero" style="padding-top:var(--nav-height);">
+      <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1400&q=80');"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content">
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a>
+          <span class="breadcrumb-sep">›</span>
+          <span>Events</span>
+        </div>
+        <h1 class="page-hero-title">Events &amp; <em>Experiences</em></h1>
+      </div>
+    </section>
+
+    <!-- ========== TABS ========== -->
+    <section class="section">
+      <div class="container">
+
+        <div class="events-tabs" role="tablist">
+          <button class="events-tab active" data-tab="current-events" role="tab" aria-selected="true">Current Events</button>
+          <button class="events-tab" data-tab="upcoming-events" role="tab" aria-selected="false">Upcoming Events</button>
+        </div>
+
+        <!-- ===== CURRENT EVENTS PANEL ===== -->
+        <div id="current-events" class="events-tab-panel" role="tabpanel">
+
+          <!-- Featured Current Event -->
+          <div class="featured-event reveal">
+            <div class="featured-event-img-wrapper">
+              <img
+                src="https://i.pinimg.com/1200x/71/16/cc/7116cc06b109915940db48e73fefde80.jpg"
+                alt="FontDale Summer Showcase"
+                class="featured-event-img"
+                loading="lazy"
+              >
+              <span class="featured-event-badge">Featured</span>
+            </div>
+            <div class="featured-event-content">
+              <span class="section-label">Running Now</span>
+              <div class="featured-event-date">
+                <span class="featured-date-num">15</span>
+                <div class="featured-date-info">
+                  <span class="featured-date-month">June</span>
+                  <span class="featured-date-year">– 30 June 2025</span>
+                </div>
+              </div>
+              <h2 class="featured-event-title">FontDale Auto Showcase 2025</h2>
+              <p class="featured-event-text">An exclusive celebration of automotive innovation and performance, featuring luxury car showcases, interactive exhibitions, and limited-edition vehicle collections from over 30 renowned automotive brands. This year's theme, “Driven by the Future,” explores the fusion of timeless engineering, advanced technology, and visionary design.</p>
+              <ul class="event-detail-list">
+                <li class="event-detail-item"><span class="icon">📍</span> North Gallery Atrium & Lumen Skywalk</li>
+                <li class="event-detail-item"><span class="icon">🕐</span> Daily 10:00 – 21:00</li>
+                <li class="event-detail-item"><span class="icon">🎟</span> Free Admission · RSVP Recommended</li>
+              </ul>
+              <a href="newsletter.html" class="btn btn-primary btn-arrow">RSVP Now</a>
+            </div>
+          </div>
+
+          <!-- Current Events Grid -->
+          <div class="events-grid" style="margin-top: var(--spacing-xl);">
+
+            <article class="event-grid-card reveal">
+              <img
+                src="https://townsquare.media/site/495/files/2022/11/attachment-mall-ImKukie.jpg?w=1200&h=0&zc=1&s=0&a=t&q=89&format=natural"
+                alt="Artisan Craft Market"
+                class="event-grid-img"
+                loading="lazy"
+              >
+              <div class="event-grid-body">
+                <div class="event-grid-date-row">
+                  <span class="event-grid-date">📅 Jun 20 – Jun 22, 2025</span>
+                  <span class="event-grid-tag">Craft</span>
+                </div>
+                <h3 class="event-grid-title">Craft Market</h3>
+                <p class="event-grid-desc">Local artisans and independent designers showcase handcrafted goods, jewelry, pottery, and limited-edition pieces across South Pavilion's ground floor.</p>
+                <ul class="event-detail-list" style="margin-top:0.75rem;">
+                  <li class="event-detail-item" style="font-size:0.75rem;"><span class="icon">📍</span> South Pavilion, Level 1</li>
+                  <li class="event-detail-item" style="font-size:0.75rem;"><span class="icon">🕐</span> 10:00 – 21:00</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="event-grid-card reveal reveal-delay-1">
+              <img
+                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80"
+                alt="Culinary Masters Night"
+                class="event-grid-img"
+                loading="lazy"
+              >
+              <div class="event-grid-body">
+                <div class="event-grid-date-row">
+                  <span class="event-grid-date">📅 Jun 25, 2025</span>
+                  <span class="event-grid-tag">Dining</span>
+                </div>
+                <h3 class="event-grid-title">Culinary Masters</h3>
+                <p class="event-grid-desc">Celebrity chefs take over FontDale's food hall for one exclusive evening of tasting menus, live cooking demonstrations, and rare ingredient showcases.</p>
+                <ul class="event-detail-list" style="margin-top:0.75rem;">
+                  <li class="event-detail-item" style="font-size:0.75rem;"><span class="icon">📍</span> North Gallery Food Floor</li>
+                  <li class="event-detail-item" style="font-size:0.75rem;"><span class="icon">🎟</span> Ticketed — Rp 350,000/person</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="event-grid-card reveal reveal-delay-2">
+              <img
+                src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=80"
+                alt="Lumen Live Sessions"
+                class="event-grid-img"
+                loading="lazy"
+              >
+              <div class="event-grid-body">
+                <div class="event-grid-date-row">
+                  <span class="event-grid-date">📅 Every Sunday</span>
+                  <span class="event-grid-tag">Music</span>
+                </div>
+                <h3 class="event-grid-title">Lumen Live Music</h3>
+                <p class="event-grid-desc">Every Sunday, the iconic Lumen Skywalk transforms into a stage for live acoustic performances by emerging and established local musicians.</p>
+                <ul class="event-detail-list" style="margin-top:0.75rem;">
+                  <li class="event-detail-item" style="font-size:0.75rem;"><span class="icon">📍</span> Lumen Skywalk</li>
+                  <li class="event-detail-item" style="font-size:0.75rem;"><span class="icon">🕐</span> 16:00 – 20:00</li>
+                </ul>
+              </div>
+            </article>
+
+          </div><!-- end current events grid -->
+        </div><!-- end current events panel -->
+
+        <!-- ===== UPCOMING EVENTS PANEL ===== -->
+        <div id="upcoming-events" class="events-tab-panel" style="display:none;" role="tabpanel">
+
+          <div style="max-width:680px;margin-bottom:var(--spacing-xl);" class="reveal">
+            <span class="section-label">Coming Soon</span>
+            <h2 class="section-title" style="font-size:2rem;">Upcoming <em>Events</em></h2>
+            <p style="font-size:0.85rem;color:var(--color-text-muted);margin-top:0.75rem;line-height:1.8;">Mark your calendar — FontDale has an exciting lineup of events through the rest of 2025. Subscribe to our newsletter to get early access and exclusive invitations.</p>
+          </div>
+
+          <div class="upcoming-list reveal">
+
+            <div class="upcoming-item">
+              <div class="upcoming-date-col">
+                <div class="upcoming-day">05</div>
+                <div class="upcoming-month">Jul</div>
+              </div>
+              <div class="upcoming-content">
+                <h3 class="upcoming-title">Independence Day Fashion Week</h3>
+                <p class="upcoming-desc">A week-long celebration featuring runway shows by 15 of Indonesia's leading designers, honoring national heritage through fashion innovation.</p>
+                <div class="upcoming-meta">
+                  <span class="upcoming-meta-item"><span class="icon">📍</span> Main Atrium, North Gallery</span>
+                  <span class="upcoming-meta-item"><span class="icon">🕐</span> Jul 5 – 11, 2025</span>
+                  <span class="upcoming-meta-item"><span class="icon">🎟</span> Free Admission</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="upcoming-item">
+              <div class="upcoming-date-col">
+                <div class="upcoming-day">19</div>
+                <div class="upcoming-month">Jul</div>
+              </div>
+              <div class="upcoming-content">
+                <h3 class="upcoming-title">Kids Summer Workshop Series</h3>
+                <p class="upcoming-desc">Fun and educational workshops for children aged 5–14 covering art, cooking, and science — held every Saturday throughout the school holidays.</p>
+                <div class="upcoming-meta">
+                  <span class="upcoming-meta-item"><span class="icon">📍</span> South Pavilion, Level 2</span>
+                  <span class="upcoming-meta-item"><span class="icon">🕐</span> Every Saturday 10:00–13:00</span>
+                  <span class="upcoming-meta-item"><span class="icon">🎟</span> Rp 150,000/child</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="upcoming-item">
+              <div class="upcoming-date-col">
+                <div class="upcoming-day">02</div>
+                <div class="upcoming-month">Aug</div>
+              </div>
+              <div class="upcoming-content">
+                <h3 class="upcoming-title">FontDale Wine &amp; Dine Gala</h3>
+                <p class="upcoming-desc">An exclusive black-tie dinner experience featuring five-course menus crafted by resident chefs, paired with an international wine selection in FontDale's grand atrium.</p>
+                <div class="upcoming-meta">
+                  <span class="upcoming-meta-item"><span class="icon">📍</span> Grand Atrium</span>
+                  <span class="upcoming-meta-item"><span class="icon">🕐</span> 19:00 – 23:00</span>
+                  <span class="upcoming-meta-item"><span class="icon">🎟</span> Rp 850,000/person</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="upcoming-item">
+              <div class="upcoming-date-col">
+                <div class="upcoming-day">17</div>
+                <div class="upcoming-month">Aug</div>
+              </div>
+              <div class="upcoming-content">
+                <h3 class="upcoming-title">National Day Celebration</h3>
+                <p class="upcoming-desc">Join FontDale in celebrating Indonesia's 80th Independence Day with cultural performances, traditional food bazaar, and fireworks viewing from the Lumen Skywalk.</p>
+                <div class="upcoming-meta">
+                  <span class="upcoming-meta-item"><span class="icon">📍</span> All Wings</span>
+                  <span class="upcoming-meta-item"><span class="icon">🕐</span> Aug 17–18, 2025</span>
+                  <span class="upcoming-meta-item"><span class="icon">🎟</span> Free Admission</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="upcoming-item">
+              <div class="upcoming-date-col">
+                <div class="upcoming-day">12</div>
+                <div class="upcoming-month">Sep</div>
+              </div>
+              <div class="upcoming-content">
+                <h3 class="upcoming-title">FontDale Design Summit</h3>
+                <p class="upcoming-desc">A two-day summit featuring talks, panels, and workshops led by leading voices in fashion, architecture, interior design, and creative entrepreneurship.</p>
+                <div class="upcoming-meta">
+                  <span class="upcoming-meta-item"><span class="icon">📍</span> Skywalk Conference Hall</span>
+                  <span class="upcoming-meta-item"><span class="icon">🕐</span> Sep 12–13, 2025</span>
+                  <span class="upcoming-meta-item"><span class="icon">🎟</span> Rp 200,000/day</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="upcoming-item">
+              <div class="upcoming-date-col">
+                <div class="upcoming-day">25</div>
+                <div class="upcoming-month">Dec</div>
+              </div>
+              <div class="upcoming-content">
+                <h3 class="upcoming-title">FontDale Christmas &amp; Year-End Festival</h3>
+                <p class="upcoming-desc">The most spectacular celebration of the year — iconic festive installations, pop-up gift markets, carol performances, and exclusive holiday collections across all wings.</p>
+                <div class="upcoming-meta">
+                  <span class="upcoming-meta-item"><span class="icon">📍</span> All Wings</span>
+                  <span class="upcoming-meta-item"><span class="icon">🕐</span> Dec 25 – Jan 1, 2026</span>
+                  <span class="upcoming-meta-item"><span class="icon">🎟</span> Free Admission</span>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- end upcoming-list -->
+
+          <div style="margin-top:var(--spacing-lg);text-align:center;" class="reveal">
+            <p style="font-size:0.85rem;color:var(--color-text-muted);margin-bottom:var(--spacing-md);">Don't miss a single event — subscribe to our newsletter for early access and exclusive invitations.</p>
+            <a href="newsletter.html" class="btn btn-primary btn-arrow">Get Event Alerts</a>
+          </div>
+
+        </div><!-- end upcoming events panel -->
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" aria-label="Site Footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <span class="logo-name">Font<span>Dale</span></span>
+          </a>
+          <p class="footer-desc">FontDale is Jakarta's premier lifestyle mall located at Arcadia Circle. Opened in 2025, home to over 200 brands across two iconic wings.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Instagram">ig</a>
+            <a href="#" class="social-link" aria-label="Twitter">x</a>
+            <a href="#" class="social-link" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="directory.html">Store Directory</a></li>
+            <li><a href="events.html">Events Calendar</a></li>
+            <li><a href="about.html">About FontDale</a></li>
+            <li><a href="newsletter.html">Newsletter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Wings</h4>
+          <ul class="footer-links">
+            <li><a href="directory.html">North Gallery</a></li>
+            <li><a href="directory.html">South Pavilion</a></li>
+            <li><a href="directory.html">Lumen Skywalk</a></li>
+            <li><a href="directory.html">Food Hall</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">📍</span>
+            <span class="footer-contact-text">Arcadia Circle, West District<br>City Center, 12345</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">🕐</span>
+            <span class="footer-contact-text">Daily: 10:00 – 22:00</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">✉</span>
+            <span class="footer-contact-text">hello@fontdale.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 FontDale. All rights reserved.</p>
+        <nav class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scroll-top" aria-label="Scroll to top">↑</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FontDale Newsletter — Subscribe to receive exclusive event invites, new store announcements, and member-only offers from FontDale.">
+  <title>Newsletter — FontDale</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header scrolled" id="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="../index.html" class="logo">
+          <span class="logo-name">Font<span>Dale</span></span>
+          <span class="logo-tagline">Premium Lifestyle Mall</span>
+        </a>
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="directory.html" class="nav-link">Directory</a>
+          <a href="events.html" class="nav-link">Events</a>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="newsletter.html" class="nav-link active">Newsletter</a>
+        </nav>
+        <div class="header-actions">
+          <a href="newsletter.html" class="header-cta">Subscribe</a>
+          <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+    <a href="../index.html" class="nav-link">Home</a>
+    <a href="directory.html" class="nav-link">Directory</a>
+    <a href="events.html" class="nav-link">Events</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="newsletter.html" class="nav-link">Newsletter</a>
+  </nav>
+
+  <main>
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero" style="padding-top:var(--nav-height);height:45vh;min-height:300px;">
+      <div class="page-hero-bg" style="background-image:url('https://i.pinimg.com/1200x/46/21/00/4621006b52d75a4ed93f9495caafcc6e.jpg');"></div>
+      <div class="page-hero-overlay" style="background:linear-gradient(to top, rgba(20,20,20,0.95) 0%, rgba(20,20,20,0.5) 60%);"></div>
+      <div class="container page-hero-content">
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a>
+          <span class="breadcrumb-sep">›</span>
+          <span>Newsletter</span>
+        </div>
+        <h1 class="page-hero-title">Join the <em>Inner Circle</em></h1>
+      </div>
+    </section>
+
+    <!-- ========== NEWSLETTER FORM SECTION ========== -->
+    <section class="section" aria-label="Newsletter Registration Form">
+      <div class="container">
+        <div class="newsletter-layout">
+
+          <!-- ===== FORM COLUMN ===== -->
+          <div>
+            <div class="newsletter-form-container">
+              <h2 class="newsletter-form-title">Subscribe to <em>FontDale</em></h2>
+              <p class="newsletter-form-subtitle">
+                Join over 50,000 FontDale members who receive exclusive event invitations, early access to sales, new store announcements, and curated lifestyle content. Fill in the form below to begin your FontDale journey.
+              </p>
+
+              <!-- Success Message (hidden initially) -->
+              <div id="newsletter-success" class="form-success" role="alert" aria-live="polite">
+                <span class="success-icon">✓</span>
+                <h3 class="success-title">Welcome to FontDale!</h3>
+                <p class="success-text">
+                  You've been successfully subscribed to the FontDale newsletter.<br>
+                  Check your inbox soon for your first exclusive update.
+                </p>
+              </div>
+
+              <!-- The actual form -->
+              <div id="newsletter-form-fields">
+                <form id="newsletter-form" novalidate>
+
+                  <!-- PERSONAL INFORMATION -->
+                  <p class="form-section-heading">Personal Information</p>
+
+                  <div class="form-row">
+                    <!-- Full Name -->
+                    <div class="form-group">
+                      <label class="form-label" for="name">
+                        Full Name <span class="required">*</span>
+                      </label>
+                      <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        class="form-control"
+                        placeholder="e.g. Franz Diego"
+                        autocomplete="name"
+                        aria-describedby="name-error"
+                      >
+                      <span id="name-error" class="form-error" role="alert"></span>
+                    </div>
+
+                    <!-- Email Address -->
+                    <div class="form-group">
+                      <label class="form-label" for="email">
+                        Email Address <span class="required">*</span>
+                      </label>
+                      <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        class="form-control"
+                        placeholder="e.g. franz@example.com"
+                        autocomplete="email"
+                        aria-describedby="email-error"
+                      >
+                      <span id="email-error" class="form-error" role="alert"></span>
+                    </div>
+                  </div>
+
+                  <!-- Phone Number -->
+                  <div class="form-group">
+                    <label class="form-label" for="phone">
+                      Phone Number <span class="required">*</span>
+                    </label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      class="form-control"
+                      placeholder="e.g. 0812 3456 7890"
+                      autocomplete="tel"
+                      aria-describedby="phone-error"
+                    >
+                    <span id="phone-error" class="form-error" role="alert"></span>
+                  </div>
+
+                  <!-- TOPICS OF INTEREST -->
+                  <p class="form-section-heading">Topics of Interest</p>
+
+                  <div class="form-group">
+                    <label class="form-label">
+                      Select your interests <span class="required">*</span>
+                    </label>
+                    <div class="checkbox-group" role="group" aria-describedby="topics-error">
+                      <label class="checkbox-item">
+                        <input type="checkbox" name="topics" value="fashion">
+                        Fashion &amp; Apparel
+                      </label>
+                      <label class="checkbox-item">
+                        <input type="checkbox" name="topics" value="dining">
+                        Dining &amp; Culinary
+                      </label>
+                      <label class="checkbox-item">
+                        <input type="checkbox" name="topics" value="lifestyle">
+                        Lifestyle &amp; Home
+                      </label>
+                      <label class="checkbox-item">
+                        <input type="checkbox" name="topics" value="beauty">
+                        Beauty &amp; Wellness
+                      </label>
+                      <label class="checkbox-item">
+                        <input type="checkbox" name="topics" value="entertainment">
+                        Entertainment &amp; Events
+                      </label>
+                      <label class="checkbox-item">
+                        <input type="checkbox" name="topics" value="promotions">
+                        Exclusive Promotions &amp; Sales
+                      </label>
+                    </div>
+                    <span id="topics-error" class="form-error" role="alert"></span>
+                  </div>
+
+                  <!-- UPDATE PREFERENCES -->
+                  <p class="form-section-heading">Update Preferences</p>
+
+                  <div class="form-group">
+                    <label class="form-label">
+                      How often would you like to hear from us? <span class="required">*</span>
+                    </label>
+                    <div class="radio-group" role="radiogroup" aria-describedby="frequency-error">
+                      <label class="radio-item">
+                        <input type="radio" name="frequency" value="weekly">
+                        Weekly Digest — Every Monday morning
+                      </label>
+                      <label class="radio-item">
+                        <input type="radio" name="frequency" value="biweekly">
+                        Bi-Weekly — Every other Friday
+                      </label>
+                      <label class="radio-item">
+                        <input type="radio" name="frequency" value="monthly">
+                        Monthly Roundup — First day of each month
+                      </label>
+                      <label class="radio-item">
+                        <input type="radio" name="frequency" value="events-only">
+                        Events Only — Only before major events
+                      </label>
+                    </div>
+                    <span id="frequency-error" class="form-error" role="alert"></span>
+                  </div>
+
+                  <!-- Optional: Where did you hear about us -->
+                  <div class="form-group">
+                    <label class="form-label" for="source">How did you hear about FontDale?</label>
+                    <select id="source" name="source" class="form-control">
+                      <option value="" disabled selected>Select an option...</option>
+                      <option value="social-media">Social Media</option>
+                      <option value="friend">Friend or Family</option>
+                      <option value="search">Search Engine</option>
+                      <option value="event">Visited an Event</option>
+                      <option value="store">In-Store Recommendation</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+
+                  <!-- Submit -->
+                  <div style="margin-top:var(--spacing-lg);">
+                    <p style="font-size:0.75rem;color:var(--color-text-muted);margin-bottom:var(--spacing-md);line-height:1.7;">
+                      By subscribing, you agree to receive marketing communications from FontDale. You can unsubscribe at any time. Fields marked with <span style="color:var(--color-gold);">*</span> are required.
+                    </p>
+                    <button type="submit" class="btn btn-primary btn-arrow" style="width:100%;justify-content:center;">
+                      Subscribe to FontDale
+                    </button>
+                  </div>
+
+                </form>
+              </div>
+              <!-- end newsletter-form-fields -->
+            </div>
+          </div>
+
+          <!-- ===== SIDEBAR ===== -->
+          <div class="newsletter-sidebar">
+
+            <!-- Member Perks -->
+            <div class="sidebar-widget reveal">
+              <h3 class="sidebar-widget-title">Member Perks</h3>
+              <div class="sidebar-perks">
+                <div class="sidebar-perk">
+                  <span class="perk-icon">🎟</span>
+                  <div>
+                    <p class="perk-title">Early Event Access</p>
+                    <p class="perk-text">Get early bird tickets and priority invitations to FontDale's most exclusive events before the general public.</p>
+                  </div>
+                </div>
+                <div class="sidebar-perk">
+                  <span class="perk-icon">🛍</span>
+                  <div>
+                    <p class="perk-title">Exclusive Offers</p>
+                    <p class="perk-text">Members-only discounts and curated deals from your favourite FontDale tenants delivered straight to your inbox.</p>
+                  </div>
+                </div>
+                <div class="sidebar-perk">
+                  <span class="perk-icon">✨</span>
+                  <div>
+                    <p class="perk-title">New Store Alerts</p>
+                    <p class="perk-text">Be among the first to know when a new brand joins FontDale, including opening day special promotions.</p>
+                  </div>
+                </div>
+                <div class="sidebar-perk">
+                  <span class="perk-icon">🍽</span>
+                  <div>
+                    <p class="perk-title">Dining Highlights</p>
+                    <p class="perk-text">Curated dining recommendations, chef spotlights, and reservation tips from FontDale's food destinations.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="sidebar-widget reveal reveal-delay-1">
+              <h3 class="sidebar-widget-title">By the Numbers</h3>
+              <div style="display:flex;flex-direction:column;gap:1rem;margin-top:0.5rem;">
+                <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:0.75rem;border-bottom:1px solid rgba(201,168,76,0.1);">
+                  <span style="font-size:0.82rem;color:var(--color-text-muted);">Newsletter Subscribers</span>
+                  <span style="font-family:var(--font-display);font-size:1.3rem;color:var(--color-gold);">50K+</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:0.75rem;border-bottom:1px solid rgba(201,168,76,0.1);">
+                  <span style="font-size:0.82rem;color:var(--color-text-muted);">Issues Published</span>
+                  <span style="font-family:var(--font-display);font-size:1.3rem;color:var(--color-gold);">24</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <span style="font-size:0.82rem;color:var(--color-text-muted);">Avg. Open Rate</span>
+                  <span style="font-family:var(--font-display);font-size:1.3rem;color:var(--color-gold);">68%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Follow -->
+            <div class="sidebar-widget reveal reveal-delay-2" style="text-align:center;">
+              <h3 class="sidebar-widget-title">Follow FontDale</h3>
+              <p style="font-size:0.78rem;color:var(--color-text-muted);margin-bottom:var(--spacing-md);">Stay connected on social media for daily inspiration and real-time event updates.</p>
+              <div style="display:flex;justify-content:center;gap:0.75rem;flex-wrap:wrap;">
+                <a href="#" class="social-link" aria-label="Facebook" style="width:48px;height:48px;">f</a>
+                <a href="#" class="social-link" aria-label="Instagram" style="width:48px;height:48px;">ig</a>
+                <a href="#" class="social-link" aria-label="Twitter" style="width:48px;height:48px;">x</a>
+                <a href="#" class="social-link" aria-label="YouTube" style="width:48px;height:48px;">yt</a>
+              </div>
+            </div>
+
+          </div><!-- end sidebar -->
+        </div><!-- end newsletter-layout -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" aria-label="Site Footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <span class="logo-name">Font<span>Dale</span></span>
+          </a>
+          <p class="footer-desc">FontDale is Jakarta's premier lifestyle mall located at Arcadia Circle. Opened in 2025, home to over 200 brands across two iconic wings.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Instagram">ig</a>
+            <a href="#" class="social-link" aria-label="Twitter">x</a>
+            <a href="#" class="social-link" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="directory.html">Store Directory</a></li>
+            <li><a href="events.html">Events Calendar</a></li>
+            <li><a href="about.html">About FontDale</a></li>
+            <li><a href="newsletter.html">Newsletter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Wings</h4>
+          <ul class="footer-links">
+            <li><a href="directory.html">North Gallery</a></li>
+            <li><a href="directory.html">South Pavilion</a></li>
+            <li><a href="directory.html">Lumen Skywalk</a></li>
+            <li><a href="directory.html">Food Hall</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">📍</span>
+            <span class="footer-contact-text">Arcadia Circle, West District<br>City Center, 12345</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">🕐</span>
+            <span class="footer-contact-text">Daily: 10:00 – 22:00</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">✉</span>
+            <span class="footer-contact-text">hello@fontdale.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 FontDale. All rights reserved.</p>
+        <nav class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scroll-top" aria-label="Scroll to top">↑</button>
+  <script src="../js/main.js"></script>
+  <script src="../js/newsletter.js"></script>
+</body>
+</html>
